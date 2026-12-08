@@ -1,0 +1,5 @@
+C:\Users\CC2_PC40\Documents\SharpDevelop Projects\PROYECTO-FINAL\PROYECTO-FINAL\bin\Debug\PROYECTO-FINAL.exe
+C:\Users\CC2_PC40\Documents\SharpDevelop Projects\PROYECTO-FINAL\PROYECTO-FINAL\bin\Debug\PROYECTO-FINAL.pdb
+C:\Users\CC2_PC40\Documents\SharpDevelop Projects\PROYECTO-FINAL\PROYECTO-FINAL\obj\Debug\PROYECTO-FINAL.csprojResolveAssemblyReference.cache
+C:\Users\CC2_PC40\Documents\SharpDevelop Projects\PROYECTO-FINAL\PROYECTO-FINAL\obj\Debug\PROYECTO-FINAL.exe
+C:\Users\CC2_PC40\Documents\SharpDevelop Projects\PROYECTO-FINAL\PROYECTO-FINAL\obj\Debug\PROYECTO-FINAL.pdb
