@@ -34,5 +34,24 @@ namespace PROYECTO_FINAL
 			Form2 ventanaAgregar = new Form2();
 			ventanaAgregar.ShowDialog();			
 		}
+		
+		void BtnAcercaDeClick(object sender, EventArgs e)
+		{
+			 Form3 ventanaAcerca = new Form3();
+    		ventanaAcerca.Show(); 
+    		this.Hide();   			
+		}
+		
+		void BtnRegresarClick(object sender, EventArgs e)
+		{
+			 MainForm login = new MainForm();
+    		login.Show();                   
+    		this.Close();
+		}
+		
+		void BtnSalirClick(object sender, EventArgs e)
+		{
+			Application.Exit();			
+		}
 	}
 }

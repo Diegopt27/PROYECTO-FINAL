@@ -61,6 +61,7 @@ namespace PROYECTO_FINAL
 			this.btnAcercaDe.TabIndex = 1;
 			this.btnAcercaDe.Text = "AcercaDe";
 			this.btnAcercaDe.UseVisualStyleBackColor = true;
+			this.btnAcercaDe.Click += new System.EventHandler(this.BtnAcercaDeClick);
 			// 
 			// btnRegresar
 			// 
@@ -70,6 +71,7 @@ namespace PROYECTO_FINAL
 			this.btnRegresar.TabIndex = 2;
 			this.btnRegresar.Text = "Regresar";
 			this.btnRegresar.UseVisualStyleBackColor = true;
+			this.btnRegresar.Click += new System.EventHandler(this.BtnRegresarClick);
 			// 
 			// btnSalir
 			// 
@@ -79,6 +81,7 @@ namespace PROYECTO_FINAL
 			this.btnSalir.TabIndex = 3;
 			this.btnSalir.Text = "Salir";
 			this.btnSalir.UseVisualStyleBackColor = true;
+			this.btnSalir.Click += new System.EventHandler(this.BtnSalirClick);
 			// 
 			// label1
 			// 

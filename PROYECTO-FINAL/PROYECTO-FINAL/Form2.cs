@@ -16,20 +16,17 @@ namespace PROYECTO_FINAL
 {
     public partial class Form2 : Form
     {
-        // ⚠️ Asegúrate de que el nombre del archivo .mdb sea idéntico al de tu MainForm.cs
         private string cadenaConexion = @"Provider=Microsoft.Jet.OLEDB.4.0;Data Source=" + Application.StartupPath + @"\Database PROYECTO FINAL.mdb";
 
         public Form2()
         {
             InitializeComponent();
 
-            // Conectar botones y mostrar la tabla Usuarios al abrir
             tsbAgregar.Click += TsbAgregarClick;
             tsbSalir.Click += TsbSalirClick;
             MostrarAlumnos();
         }
 
-        // Muestra todos los registros de la tabla Usuarios en el DataGridView
         void MostrarAlumnos()
         {
             try
@@ -50,7 +47,6 @@ namespace PROYECTO_FINAL
             }
         }
 
-        // Botón Agregar (tsbAgregar)
         void TsbAgregarClick(object sender, EventArgs e)
         {
             if (string.IsNullOrWhiteSpace(txtAlumnos.Text) || string.IsNullOrWhiteSpace(cmbGrupo.Text) || string.IsNullOrWhiteSpace(txtSemestre.Text))
@@ -65,7 +61,6 @@ namespace PROYECTO_FINAL
                 {
                     conexion.Open();
 
-                    // Guarda en las columnas Usuario, Grupo y Semestre de la tabla Usuarios
                     string consulta = "INSERT INTO Usuarios (Usuario, Grupo, Semestre) VALUES (?, ?, ?)";
 
                     using (OleDbCommand comando = new OleDbCommand(consulta, conexion))
@@ -80,7 +75,6 @@ namespace PROYECTO_FINAL
 
                 MessageBox.Show("Alumno agregado correctamente.", "Éxito", MessageBoxButtons.OK, MessageBoxIcon.Information);
 
-                // Limpiar controles y actualizar la tabla gris
                 txtAlumnos.Clear();
                 cmbGrupo.SelectedIndex = -1;
                 cmbGrupo.Text = "";
@@ -94,11 +88,20 @@ namespace PROYECTO_FINAL
                 MessageBox.Show("Error al guardar: " + ex.Message, "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
         }
-
-        // Botón Salir (tsbSalir)
         void TsbSalirClick(object sender, EventArgs e)
         {
             this.Close();
         }
+		
+		void DgvRegistroCellContentClick(object sender, DataGridViewCellEventArgs e)
+		{
+			 if (e.RowIndex >= 0) 
+    	{
+        DataGridViewRow fila = dgvRegistro.Rows[e.RowIndex];
+        txtAlumnos.Text = fila.Cells[0].Value.ToString(); 
+        cmbGrupo.Text = fila.Cells[1].Value.ToString();    
+        txtSemestre.Text = fila.Cells[2].Value.ToString(); 
+    	}			
+		}
     }
 }

@@ -109,6 +109,7 @@ namespace PROYECTO_FINAL
 			this.dgvRegistro.Name = "dgvRegistro";
 			this.dgvRegistro.Size = new System.Drawing.Size(361, 180);
 			this.dgvRegistro.TabIndex = 1;
+			this.dgvRegistro.CellContentClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.DgvRegistroCellContentClick);
 			// 
 			// label1
 			// 
