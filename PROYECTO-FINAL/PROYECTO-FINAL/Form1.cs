@@ -28,5 +28,11 @@ namespace PROYECTO_FINAL
 			// TODO: Add constructor code after the InitializeComponent() call.
 			//
 		}
+		
+		void BtnAgregarClick(object sender, EventArgs e)
+		{
+			Form2 ventanaAgregar = new Form2();
+			ventanaAgregar.ShowDialog();			
+		}
 	}
 }
