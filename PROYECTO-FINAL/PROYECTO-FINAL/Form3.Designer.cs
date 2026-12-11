@@ -36,6 +36,7 @@ namespace PROYECTO_FINAL
 		/// </summary>
 		private void InitializeComponent()
 		{
+			System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Form3));
 			this.label1 = new System.Windows.Forms.Label();
 			this.label2 = new System.Windows.Forms.Label();
 			this.label3 = new System.Windows.Forms.Label();
@@ -48,6 +49,8 @@ namespace PROYECTO_FINAL
 			this.label10 = new System.Windows.Forms.Label();
 			this.btnRegresar = new System.Windows.Forms.Button();
 			this.btnSalir = new System.Windows.Forms.Button();
+			this.pictureBox1 = new System.Windows.Forms.PictureBox();
+			((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
 			this.SuspendLayout();
 			// 
 			// label1
@@ -148,9 +151,9 @@ namespace PROYECTO_FINAL
 			// 
 			// btnRegresar
 			// 
-			this.btnRegresar.Location = new System.Drawing.Point(278, 250);
+			this.btnRegresar.Location = new System.Drawing.Point(261, 213);
 			this.btnRegresar.Name = "btnRegresar";
-			this.btnRegresar.Size = new System.Drawing.Size(75, 23);
+			this.btnRegresar.Size = new System.Drawing.Size(75, 60);
 			this.btnRegresar.TabIndex = 10;
 			this.btnRegresar.Text = "Regresar";
 			this.btnRegresar.UseVisualStyleBackColor = true;
@@ -158,19 +161,31 @@ namespace PROYECTO_FINAL
 			// 
 			// btnSalir
 			// 
-			this.btnSalir.Location = new System.Drawing.Point(278, 308);
+			this.btnSalir.Location = new System.Drawing.Point(261, 299);
 			this.btnSalir.Name = "btnSalir";
-			this.btnSalir.Size = new System.Drawing.Size(75, 23);
+			this.btnSalir.Size = new System.Drawing.Size(75, 47);
 			this.btnSalir.TabIndex = 11;
 			this.btnSalir.Text = "Salir";
 			this.btnSalir.UseVisualStyleBackColor = true;
 			this.btnSalir.Click += new System.EventHandler(this.BtnSalirClick);
 			// 
+			// pictureBox1
+			// 
+			this.pictureBox1.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox1.Image")));
+			this.pictureBox1.Location = new System.Drawing.Point(12, 98);
+			this.pictureBox1.Name = "pictureBox1";
+			this.pictureBox1.Size = new System.Drawing.Size(133, 111);
+			this.pictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
+			this.pictureBox1.TabIndex = 12;
+			this.pictureBox1.TabStop = false;
+			// 
 			// Form3
 			// 
 			this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
 			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+			this.BackColor = System.Drawing.SystemColors.ActiveCaption;
 			this.ClientSize = new System.Drawing.Size(401, 390);
+			this.Controls.Add(this.pictureBox1);
 			this.Controls.Add(this.btnSalir);
 			this.Controls.Add(this.btnRegresar);
 			this.Controls.Add(this.label10);
@@ -185,8 +200,10 @@ namespace PROYECTO_FINAL
 			this.Controls.Add(this.label1);
 			this.Name = "Form3";
 			this.Text = "Form3";
+			((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
 			this.ResumeLayout(false);
 		}
+		private System.Windows.Forms.PictureBox pictureBox1;
 		private System.Windows.Forms.Button btnSalir;
 		private System.Windows.Forms.Button btnRegresar;
 		private System.Windows.Forms.Label label6;

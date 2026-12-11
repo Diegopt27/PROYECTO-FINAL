@@ -117,4 +117,59 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
+  <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <data name="btnAgregar.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8
+        YQUAAAAJcEhZcwAADsQAAA7EAZUrDhsAAAFGSURBVFhH7dYxSgRBEIXhPYGCiWAogkdRMdMjmIniHsDE
+        zFQPY2ygkdGiIoiRgRiZiImB+j9woHbs6apuOjCYBx/sMtM1L9ie7QmZ4gPfDb1hF6G0fnhnhlD6C6+w
+        hc0C23iCnfOIUOwiOUdNLmDnVBe4xSEOChzhBXZOdYFWxgKvWIKb1OJW7rGMbFILPZdYG3ACe69bwt4c
+        pS03FO0K3aMX3Ofv52wJOzgqUkA/wh24JezgqGgBxS1hB0eVFFCyJezgqNICymAJOziqpoBiS9xhAXOD
+        o3IF9pFak3KK5AVPrsA63pFa1/eM5AVProCygg2kzg5yDM35wp/hEV4BLyrRzZobHDUWGAs0LaCtYIdH
+        NC1wbb5ENS2wiD3oKO7RSah5gZKc4V8UuIGG1OpexcUF9O/VLWxB58airOIBNTunj4dPpj8h+TRqlLKy
+        0AAAAABJRU5ErkJggg==
+</value>
+  </data>
+  <data name="btnAcercaDe.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAABGdBTUEAALGPC/xhBQAAACBjSFJNAAB6
+        JgAAgIQAAPoAAACA6AAAdTAAAOpgAAA6mAAAF3CculE8AAAACXBIWXMAAAVNAAAFTQFIh9MSAAACXUlE
+        QVRYR+3XW2iPYQDH8T8XTuXC6coVd5qSQ4toSLbdsAspF25cUBKNu6W10OSQXGxm0m52o9yYMxGlyGFI
+        zS0jYxfOjUUzvt+3/7+Wtt7nPZgLfvVpPc//fZ/neU/P86yQIWMxD/twE28wiJ/4hAc4jkpMRK6ZjYN4
+        gVKnA/ha9L1Ypw84jQo46MypxhPYuB3dxR6sx3LY0Rrswnl4Nzy2F7WYhNRZhx7YYBc2YRpGird+FS7A
+        O/QNR5BqECvxCnZ+EXMQmik4hH44CO/EGARnBm7Azi9jJpJmAg7Dd8bHsQzBccR23o35VqSMd8ILsK1T
+        CPo6puIOPKneioypgi/me6y2Ii5+xz6715hrRcZ41b6UXtBRK+LSAA8+i3FW5JDdsM37USkmLfDgxqiU
+        T5wnnEM+RqWYtMIBbI1K+cQJyxnTdmPjfO6BO6JSPkk0gGZ4YFNUyicb4HzgAhab7XAAtzDZihzirGib
+        16JSTBbiLT5jhRUZMx334ADqrIiLU+gZeEIbsn6KW/ADz+F+Iig16MMXbLQiZcrwFF7MfgQvSONxEp7o
+        ehA0hf4WF7BLsI1OzEKiLIEzlw08g29y6OMox3V4rkt64gvwRXTn496vNAhfyna4Txju63Bwrh3OoC/h
+        Of51FkyUBXgMG3BVXIxj8J0oDcRP9AQOYC/8/Rz8zj3Gl879hNu1RBna+aNi2fhlrEUH3sHfh+Nsdxvb
+        4KYmUUbqfGhcWhdhM9ztuG7IWXMnfNZuQhInpPM/lv+d/3udL8VD/JXOzRXYuYPIsudPHf93uwrvxCin
+        UPgFOXyyXVwj9+QAAAAASUVORK5CYII=
+</value>
+  </data>
+  <data name="btnRegresar.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8
+        YQUAAAAJcEhZcwAADsQAAA7EAZUrDhsAAAFRSURBVFhH7dYxSgNBGMXx1SYKJo0XsLGy8QKCrUhA8QrW
+        ooWtB9DOSm2EIFha5gRaiNra6hXEQgTR/8s6MCyzs5PZyaTQBz+yMcx+L8u6k+I/Een9vk4lu9gvD/NH
+        w79wMHqXOWb4N7IXsIdnL1AdnrWAa3i2AnXD5RhdTCy+4YY+f8YFtjGPJAkZ7vKGc6wgOrHDbVp/jSWM
+        lRTDbe/Ywwwak3q47QYL8OYMrsWpPGARtdFl0t3sWpzKE7y7aI4SQ8yiNjlKHMGbSZf4xCq8aSqhm3YD
+        O9B/kL7VJe7xAdca2x0a4yvh24w6WMcJXuFaL3p8N6auROhuqBuuj1tUz/GIoLhKxGzHW3iBfZ41BKVa
+        Ivb3gJ4DVzDnGSA4KqHdrk0Bk0Po0a8ddE5/CI0p0baAYvafzdG7MaISy+Vh6+hKnJaH00uKq9kqem78
+        6RTFD2ORL/QO5ktTAAAAAElFTkSuQmCC
+</value>
+  </data>
+  <data name="btnSalir.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAABGdBTUEAALGPC/xhBQAAACBjSFJNAAB6
+        JgAAgIQAAPoAAACA6AAAdTAAAOpgAAA6mAAAF3CculE8AAAACXBIWXMAAOw4AADsOAFxK8o4AAABaElE
+        QVRYR83XvUoDQRiF4S1VUIwoKJoEVNBY2dl4D96hVoJNUiQEomCnnTegSPxXtLb15z1kF2SJ4ZvJh+OB
+        hyQLO3uS2czuZv85c6g5mUFQ5tHFA+7z1xja9xEHmII5q9AAH3hGTAnt84JPXGMZ5qjAEzTQDqoY9tOO
+        soJdvKKffzZHBfTNg3csZQ0a5wZRBYJ3LKWBN9xCv6I5XgU2oSm4wpI2WONVYAGnOETwv8CjgKISs4O3
+        9ngWqGB68NYezyk4QQtJTkKtqGf4QgfmsTynYBsXCCphLaALVh3DVsKCluA93MFcwlJA83uMYskeRQd/
+        hwrIESbxaywFNL89JCugxExBGy5TYM3Pk9B0cMWrgKbpHEEHVzwL6ERtImgczylIuhQrya8FmoJ9TGiD
+        NV4FNqAbkkssaoM1XgW2MNYt2bg3peuI+iIqkPy2XAdP9mCiNV6XzWKg8uBW2jfq0UxJ+nD6R8mybw8b
+        xCLpszX0AAAAAElFTkSuQmCC
+</value>
+  </data>
 </root>

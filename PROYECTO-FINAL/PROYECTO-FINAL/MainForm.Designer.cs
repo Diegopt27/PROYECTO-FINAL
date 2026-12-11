@@ -108,6 +108,7 @@ namespace PROYECTO_FINAL
 			// 
 			this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
 			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+			this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(192)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
 			this.ClientSize = new System.Drawing.Size(343, 161);
 			this.Controls.Add(this.btnSalir);
 			this.Controls.Add(this.btnEntrar);
@@ -116,6 +117,7 @@ namespace PROYECTO_FINAL
 			this.Controls.Add(this.txtUsuario);
 			this.Controls.Add(this.lblUsuario);
 			this.Controls.Add(this.lblTitulo);
+			this.ForeColor = System.Drawing.Color.Black;
 			this.Name = "MainForm";
 			this.Text = "PROYECTO-FINAL";
 			this.ResumeLayout(false);

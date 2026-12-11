@@ -59,13 +59,13 @@ namespace PROYECTO_FINAL
 			// 
 			this.toolStrip1.ImageScalingSize = new System.Drawing.Size(20, 20);
 			this.toolStrip1.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
-			this.tsbAgregar,
-			this.tsbEliminar,
-			this.tsbEditar,
-			this.tsbSalir});
+									this.tsbAgregar,
+									this.tsbEliminar,
+									this.tsbEditar,
+									this.tsbSalir});
 			this.toolStrip1.Location = new System.Drawing.Point(0, 0);
 			this.toolStrip1.Name = "toolStrip1";
-			this.toolStrip1.Size = new System.Drawing.Size(513, 27);
+			this.toolStrip1.Size = new System.Drawing.Size(385, 27);
 			this.toolStrip1.TabIndex = 0;
 			this.toolStrip1.Text = "toolStrip1";
 			// 
@@ -74,7 +74,7 @@ namespace PROYECTO_FINAL
 			this.tsbAgregar.Image = ((System.Drawing.Image)(resources.GetObject("tsbAgregar.Image")));
 			this.tsbAgregar.ImageTransparentColor = System.Drawing.Color.Magenta;
 			this.tsbAgregar.Name = "tsbAgregar";
-			this.tsbAgregar.Size = new System.Drawing.Size(87, 24);
+			this.tsbAgregar.Size = new System.Drawing.Size(73, 24);
 			this.tsbAgregar.Text = "Agregar";
 			this.tsbAgregar.Click += new System.EventHandler(this.TsbAgregarClick);
 			// 
@@ -83,7 +83,7 @@ namespace PROYECTO_FINAL
 			this.tsbEliminar.Image = ((System.Drawing.Image)(resources.GetObject("tsbEliminar.Image")));
 			this.tsbEliminar.ImageTransparentColor = System.Drawing.Color.Magenta;
 			this.tsbEliminar.Name = "tsbEliminar";
-			this.tsbEliminar.Size = new System.Drawing.Size(87, 24);
+			this.tsbEliminar.Size = new System.Drawing.Size(74, 24);
 			this.tsbEliminar.Text = "Eliminar";
 			this.tsbEliminar.Click += new System.EventHandler(this.TsbEliminarClick);
 			// 
@@ -92,7 +92,7 @@ namespace PROYECTO_FINAL
 			this.tsbEditar.Image = ((System.Drawing.Image)(resources.GetObject("tsbEditar.Image")));
 			this.tsbEditar.ImageTransparentColor = System.Drawing.Color.Magenta;
 			this.tsbEditar.Name = "tsbEditar";
-			this.tsbEditar.Size = new System.Drawing.Size(72, 24);
+			this.tsbEditar.Size = new System.Drawing.Size(61, 24);
 			this.tsbEditar.Text = "Editar";
 			this.tsbEditar.Click += new System.EventHandler(this.TsbEditarClick);
 			// 
@@ -101,102 +101,98 @@ namespace PROYECTO_FINAL
 			this.tsbSalir.Image = ((System.Drawing.Image)(resources.GetObject("tsbSalir.Image")));
 			this.tsbSalir.ImageTransparentColor = System.Drawing.Color.Magenta;
 			this.tsbSalir.Name = "tsbSalir";
-			this.tsbSalir.Size = new System.Drawing.Size(62, 24);
+			this.tsbSalir.Size = new System.Drawing.Size(53, 24);
 			this.tsbSalir.Text = "Salir";
 			this.tsbSalir.Click += new System.EventHandler(this.TsbSalirClick);
 			// 
 			// dgvRegistro
 			// 
 			this.dgvRegistro.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-			this.dgvRegistro.Location = new System.Drawing.Point(16, 190);
-			this.dgvRegistro.Margin = new System.Windows.Forms.Padding(4);
+			this.dgvRegistro.Location = new System.Drawing.Point(12, 154);
 			this.dgvRegistro.Name = "dgvRegistro";
-			this.dgvRegistro.Size = new System.Drawing.Size(481, 222);
+			this.dgvRegistro.Size = new System.Drawing.Size(361, 180);
 			this.dgvRegistro.TabIndex = 1;
 			this.dgvRegistro.CellContentClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.DgvRegistroCellContentClick);
 			// 
 			// label1
 			// 
-			this.label1.Location = new System.Drawing.Point(32, 52);
-			this.label1.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+			this.label1.Location = new System.Drawing.Point(24, 42);
 			this.label1.Name = "label1";
-			this.label1.Size = new System.Drawing.Size(133, 28);
+			this.label1.Size = new System.Drawing.Size(100, 23);
 			this.label1.TabIndex = 2;
 			this.label1.Text = "Alumno";
 			// 
 			// label2
 			// 
-			this.label2.Location = new System.Drawing.Point(32, 95);
-			this.label2.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+			this.label2.Location = new System.Drawing.Point(24, 77);
 			this.label2.Name = "label2";
-			this.label2.Size = new System.Drawing.Size(133, 28);
+			this.label2.Size = new System.Drawing.Size(100, 23);
 			this.label2.TabIndex = 3;
 			this.label2.Text = "Grupo";
 			// 
 			// label3
 			// 
-			this.label3.Location = new System.Drawing.Point(32, 139);
-			this.label3.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+			this.label3.Location = new System.Drawing.Point(24, 113);
 			this.label3.Name = "label3";
-			this.label3.Size = new System.Drawing.Size(133, 28);
+			this.label3.Size = new System.Drawing.Size(100, 23);
 			this.label3.TabIndex = 4;
 			this.label3.Text = "Semestre";
 			// 
 			// txtAlumnos
 			// 
-			this.txtAlumnos.Location = new System.Drawing.Point(117, 48);
-			this.txtAlumnos.Margin = new System.Windows.Forms.Padding(4);
+			this.txtAlumnos.Location = new System.Drawing.Point(88, 39);
 			this.txtAlumnos.Name = "txtAlumnos";
-			this.txtAlumnos.Size = new System.Drawing.Size(132, 22);
+			this.txtAlumnos.Size = new System.Drawing.Size(100, 20);
 			this.txtAlumnos.TabIndex = 5;
 			// 
 			// txtSemestre
 			// 
-			this.txtSemestre.Location = new System.Drawing.Point(117, 139);
-			this.txtSemestre.Margin = new System.Windows.Forms.Padding(4);
+			this.txtSemestre.Location = new System.Drawing.Point(88, 113);
 			this.txtSemestre.Name = "txtSemestre";
-			this.txtSemestre.Size = new System.Drawing.Size(132, 22);
+			this.txtSemestre.Size = new System.Drawing.Size(100, 20);
 			this.txtSemestre.TabIndex = 6;
 			// 
 			// cmbGrupo
 			// 
 			this.cmbGrupo.FormattingEnabled = true;
 			this.cmbGrupo.Items.AddRange(new object[] {
-			"Programacion",
-			"Alimentos",
-			"CiberSeguridad",
-			"Administracion",
-			"Contabilidad",
-			"Soporte",
-			"Robotica",
-			"Mecanica"});
-			this.cmbGrupo.Location = new System.Drawing.Point(117, 95);
-			this.cmbGrupo.Margin = new System.Windows.Forms.Padding(4);
+									"Programacion",
+									"Alimentos",
+									"CiberSeguridad",
+									"Administracion",
+									"Contabilidad",
+									"Soporte",
+									"Robotica",
+									"Mecanica"});
+			this.cmbGrupo.Location = new System.Drawing.Point(88, 77);
 			this.cmbGrupo.Name = "cmbGrupo";
-			this.cmbGrupo.Size = new System.Drawing.Size(132, 24);
+			this.cmbGrupo.Size = new System.Drawing.Size(100, 21);
 			this.cmbGrupo.TabIndex = 7;
 			// 
 			// label4
 			// 
-			this.label4.Location = new System.Drawing.Point(256, 95);
+			this.label4.Location = new System.Drawing.Point(192, 77);
+			this.label4.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
 			this.label4.Name = "label4";
-			this.label4.Size = new System.Drawing.Size(100, 23);
+			this.label4.Size = new System.Drawing.Size(75, 19);
 			this.label4.TabIndex = 8;
 			this.label4.Text = "Contraseña :";
 			// 
 			// txtContraseña
 			// 
-			this.txtContraseña.Location = new System.Drawing.Point(358, 92);
+			this.txtContraseña.Location = new System.Drawing.Point(268, 75);
+			this.txtContraseña.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
 			this.txtContraseña.Name = "txtContraseña";
-			this.txtContraseña.Size = new System.Drawing.Size(126, 22);
+			this.txtContraseña.Size = new System.Drawing.Size(96, 20);
 			this.txtContraseña.TabIndex = 9;
 			this.txtContraseña.UseSystemPasswordChar = true;
 			// 
 			// Form2
 			// 
-			this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
+			this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
 			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-			this.ClientSize = new System.Drawing.Size(513, 432);
+			this.BackColor = System.Drawing.SystemColors.ActiveCaption;
+			this.ClientSize = new System.Drawing.Size(385, 351);
 			this.Controls.Add(this.txtContraseña);
 			this.Controls.Add(this.label4);
 			this.Controls.Add(this.cmbGrupo);
@@ -207,7 +203,6 @@ namespace PROYECTO_FINAL
 			this.Controls.Add(this.label1);
 			this.Controls.Add(this.dgvRegistro);
 			this.Controls.Add(this.toolStrip1);
-			this.Margin = new System.Windows.Forms.Padding(4);
 			this.Name = "Form2";
 			this.Text = "Form2";
 			this.toolStrip1.ResumeLayout(false);
@@ -215,7 +210,6 @@ namespace PROYECTO_FINAL
 			((System.ComponentModel.ISupportInitialize)(this.dgvRegistro)).EndInit();
 			this.ResumeLayout(false);
 			this.PerformLayout();
-
 		}
 		private System.Windows.Forms.ComboBox cmbGrupo;
 		private System.Windows.Forms.TextBox txtSemestre;
