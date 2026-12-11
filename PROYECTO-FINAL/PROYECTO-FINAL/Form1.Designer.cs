@@ -45,19 +45,21 @@ namespace PROYECTO_FINAL
 			// 
 			// btnAgregar
 			// 
-			this.btnAgregar.Location = new System.Drawing.Point(13, 77);
+			this.btnAgregar.Location = new System.Drawing.Point(73, 100);
+			this.btnAgregar.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
 			this.btnAgregar.Name = "btnAgregar";
-			this.btnAgregar.Size = new System.Drawing.Size(75, 23);
+			this.btnAgregar.Size = new System.Drawing.Size(179, 28);
 			this.btnAgregar.TabIndex = 0;
-			this.btnAgregar.Text = "Agregar";
+			this.btnAgregar.Text = "Agregar Estudiantes";
 			this.btnAgregar.UseVisualStyleBackColor = true;
 			this.btnAgregar.Click += new System.EventHandler(this.BtnAgregarClick);
 			// 
 			// btnAcercaDe
 			// 
-			this.btnAcercaDe.Location = new System.Drawing.Point(117, 77);
+			this.btnAcercaDe.Location = new System.Drawing.Point(229, 171);
+			this.btnAcercaDe.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
 			this.btnAcercaDe.Name = "btnAcercaDe";
-			this.btnAcercaDe.Size = new System.Drawing.Size(75, 23);
+			this.btnAcercaDe.Size = new System.Drawing.Size(100, 28);
 			this.btnAcercaDe.TabIndex = 1;
 			this.btnAcercaDe.Text = "AcercaDe";
 			this.btnAcercaDe.UseVisualStyleBackColor = true;
@@ -65,9 +67,10 @@ namespace PROYECTO_FINAL
 			// 
 			// btnRegresar
 			// 
-			this.btnRegresar.Location = new System.Drawing.Point(13, 122);
+			this.btnRegresar.Location = new System.Drawing.Point(13, 171);
+			this.btnRegresar.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
 			this.btnRegresar.Name = "btnRegresar";
-			this.btnRegresar.Size = new System.Drawing.Size(75, 23);
+			this.btnRegresar.Size = new System.Drawing.Size(100, 28);
 			this.btnRegresar.TabIndex = 2;
 			this.btnRegresar.Text = "Regresar";
 			this.btnRegresar.UseVisualStyleBackColor = true;
@@ -75,9 +78,10 @@ namespace PROYECTO_FINAL
 			// 
 			// btnSalir
 			// 
-			this.btnSalir.Location = new System.Drawing.Point(117, 122);
+			this.btnSalir.Location = new System.Drawing.Point(121, 171);
+			this.btnSalir.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
 			this.btnSalir.Name = "btnSalir";
-			this.btnSalir.Size = new System.Drawing.Size(75, 23);
+			this.btnSalir.Size = new System.Drawing.Size(100, 28);
 			this.btnSalir.TabIndex = 3;
 			this.btnSalir.Text = "Salir";
 			this.btnSalir.UseVisualStyleBackColor = true;
@@ -86,25 +90,28 @@ namespace PROYECTO_FINAL
 			// label1
 			// 
 			this.label1.Font = new System.Drawing.Font("Ravie", 21.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-			this.label1.Location = new System.Drawing.Point(41, 9);
+			this.label1.Location = new System.Drawing.Point(85, 9);
+			this.label1.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
 			this.label1.Name = "label1";
-			this.label1.Size = new System.Drawing.Size(135, 54);
+			this.label1.Size = new System.Drawing.Size(180, 66);
 			this.label1.TabIndex = 4;
 			this.label1.Text = "Menu";
 			// 
 			// MenuPrincipal
 			// 
-			this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
+			this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
 			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-			this.ClientSize = new System.Drawing.Size(238, 194);
+			this.ClientSize = new System.Drawing.Size(332, 240);
 			this.Controls.Add(this.label1);
 			this.Controls.Add(this.btnSalir);
 			this.Controls.Add(this.btnRegresar);
 			this.Controls.Add(this.btnAcercaDe);
 			this.Controls.Add(this.btnAgregar);
+			this.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
 			this.Name = "MenuPrincipal";
 			this.Text = "Form1";
 			this.ResumeLayout(false);
+
 		}
 		private System.Windows.Forms.Label label1;
 		private System.Windows.Forms.Button btnSalir;

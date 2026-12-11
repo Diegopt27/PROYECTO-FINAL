@@ -61,13 +61,14 @@ namespace PROYECTO_FINAL
                 {
                     conexion.Open();
 
-                    string consulta = "INSERT INTO Usuarios (Usuario, Grupo, Semestre) VALUES (?, ?, ?)";
+                    string consulta = "INSERT INTO Usuarios (Usuario, Grupo, Semestre, Contraseña) VALUES (?, ?, ?, ?)";
 
                     using (OleDbCommand comando = new OleDbCommand(consulta, conexion))
                     {
                         comando.Parameters.AddWithValue("?", txtAlumnos.Text);
                         comando.Parameters.AddWithValue("?", cmbGrupo.Text);
                         comando.Parameters.AddWithValue("?", txtSemestre.Text);
+                        comando.Parameters.AddWithValue("?", txtContraseña.Text);
 
                         comando.ExecuteNonQuery();
                     }
@@ -79,6 +80,7 @@ namespace PROYECTO_FINAL
                 cmbGrupo.SelectedIndex = -1;
                 cmbGrupo.Text = "";
                 txtSemestre.Clear();
+                txtContraseña.Clear();
                 txtAlumnos.Focus();
 
                 MostrarAlumnos();
@@ -98,10 +100,80 @@ namespace PROYECTO_FINAL
 			 if (e.RowIndex >= 0) 
     	{
         DataGridViewRow fila = dgvRegistro.Rows[e.RowIndex];
-        txtAlumnos.Text = fila.Cells[0].Value.ToString(); 
-        cmbGrupo.Text = fila.Cells[1].Value.ToString();    
-        txtSemestre.Text = fila.Cells[2].Value.ToString(); 
-    	}			
+        txtAlumnos.Text = fila.Cells[1].Value.ToString();
+		txtContraseña.Text = fila.Cells[2].Value.ToString();
+		cmbGrupo.Text = fila.Cells[3].Value.ToString();
+		txtSemestre.Text = fila.Cells[4].Value.ToString();		
+		}
+		}
+		void TsbEliminarClick(object sender, EventArgs e)
+		{
+    		if (dgvRegistro.CurrentRow == null)
+    		{
+        		MessageBox.Show("Selecciona un usuario de la tabla");
+        		return;
+    		}
+
+    		if (MessageBox.Show("¿Seguro que quieres eliminarlo?", "Eliminar", MessageBoxButtons.YesNo) == DialogResult.No)
+    		{
+        		return;
+    		}
+
+    		int id = Convert.ToInt32(dgvRegistro.CurrentRow.Cells[0].Value);
+
+    		try
+    		{
+        		using (OleDbConnection conexion = new OleDbConnection(cadenaConexion))
+        		{
+            		conexion.Open();
+            		string consulta = "DELETE FROM Usuarios WHERE Id = ?";
+            		using (OleDbCommand comando = new OleDbCommand(consulta, conexion))
+            		{
+                		comando.Parameters.AddWithValue("?", id);
+                		comando.ExecuteNonQuery();
+            		}
+        		}
+        		MessageBox.Show("Usuario eliminado");
+        		MostrarAlumnos();
+    		}
+    		catch (Exception ex)
+    		{
+        		MessageBox.Show("Error al eliminar: " + ex.Message);
+    		}
+		}
+		void TsbEditarClick(object sender, EventArgs e)
+		{
+    		if (dgvRegistro.CurrentRow == null)
+    		{
+        		MessageBox.Show("Selecciona un usuario de la tabla");
+        		return;
+    		}
+
+    		int id = Convert.ToInt32(dgvRegistro.CurrentRow.Cells[0].Value);
+
+    		try
+    		{
+        		using (OleDbConnection conexion = new OleDbConnection(cadenaConexion))
+        		{
+            		conexion.Open();
+            		string consulta = "UPDATE Usuarios SET Usuario = ?, Contraseña = ?, Grupo = ?, Semestre = ? WHERE Id = ?";
+            		using (OleDbCommand comando = new OleDbCommand(consulta, conexion))
+            		{
+                		comando.Parameters.AddWithValue("?", txtAlumnos.Text);
+                		comando.Parameters.AddWithValue("?", txtContraseña.Text);
+                		comando.Parameters.AddWithValue("?", cmbGrupo.Text);
+                		comando.Parameters.AddWithValue("?", txtSemestre.Text);
+                		comando.Parameters.AddWithValue("?", id);
+                		comando.ExecuteNonQuery();
+            		}
+        		}
+        		MessageBox.Show("Usuario editado");
+        		MostrarAlumnos();
+    		}
+    		catch (Exception ex)
+    		{
+        		MessageBox.Show("Error al editar: " + ex.Message);
+    		}
 		}
     }
 }

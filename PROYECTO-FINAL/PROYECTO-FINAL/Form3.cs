@@ -28,5 +28,9 @@ namespace PROYECTO_FINAL
 			// TODO: Add constructor code after the InitializeComponent() call.
 			//
 		}
+		void Label7Click(object sender, EventArgs e)
+		{
+	
+		}
 	}
 }
