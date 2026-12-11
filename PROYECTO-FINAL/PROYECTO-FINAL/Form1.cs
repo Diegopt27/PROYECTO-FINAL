@@ -37,7 +37,7 @@ namespace PROYECTO_FINAL
 		
 		void BtnAcercaDeClick(object sender, EventArgs e)
 		{
-			 Form3 ventanaAcerca = new Form3();
+			Form3 ventanaAcerca = new Form3();
     		ventanaAcerca.Show(); 
     		this.Hide();   			
 		}

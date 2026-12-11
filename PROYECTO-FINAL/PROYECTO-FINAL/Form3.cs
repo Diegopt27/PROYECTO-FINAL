@@ -32,5 +32,17 @@ namespace PROYECTO_FINAL
 		{
 	
 		}
+		
+		void BtnSalirClick(object sender, EventArgs e)
+		{
+			Close();
+		}
+		
+		void BtnRegresarClick(object sender, EventArgs e)
+		{
+			MenuPrincipal ventanaPrincipal = new MenuPrincipal();
+    		ventanaPrincipal.Show();
+    		this.Close();			
+		}
 	}
 }
